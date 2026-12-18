@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiftlean"
+version = "1.0.0"
+description = "CUDA graph replay and demand-sized resident KV caches for inference harnesses"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.12", "transformers>=5.14,<6"]
+
+[project.optional-dependencies]
+nf4 = ["bitsandbytes>=0.49.2"]
+
+[tool.setuptools]
+py-modules = ["graph_decode", "swiftlean"]
